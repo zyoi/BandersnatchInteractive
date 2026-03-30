@@ -324,7 +324,7 @@ function addChoices(r) {
 	}else{
 		let index = 0;
 		for (let x of r.choices) {
-			var caption = r.defaultChoiceIndex == index ? '[' + x.text + ']' : x.text;
+			var caption = x.text;
 			addItem(ul, caption, 'javascript:choice(' + index + ')', x);
 			index++;
 		}
